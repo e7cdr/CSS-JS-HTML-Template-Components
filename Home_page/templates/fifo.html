@@ -1,0 +1,782 @@
+<div class="-my-2 overflow-x-auto">
+ <div class="py-2 align-middle inline-block min-w-full rounded-none">
+  <div class="shadow overflow-hidden border-b border-gray-200 rounded-none">
+   <table class="min-w-full divide-y divide-gray-200 border-collapse rounded-none">
+    <thead class="font-bold">
+     <tr>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">Base</th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">Name</th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">
+       Birth Year
+      </th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">
+       Country
+      </th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">
+       State
+      </th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">ZIP</th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">M\F</th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">
+       Price
+      </th>
+      <th class="px-2 py-3 bg-blue-100 text-left text-xs leading-4 text-gray-900 uppercase tracking-wider text-center">
+       Uploaded
+      </th>
+      <th class="px-2 py-3 bg-blue-100 w-max-12 text-right">
+       <div>
+        <button
+         wire:click="addAll"
+         class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-5 mx-0 rounded-none"
+        >
+         Add to basket
+        </button>
+        <button
+         wire:click="deleteAll"
+         class="border-red-400 border-2 hover:border-red-600 text-red-600 font-bold py-2 px-5 mx-0 rounded-none"
+         style=""
+        >
+         Delete from basket
+        </button>
+       </div>
+      </th>
+     </tr>
+    </thead>
+    <tbody class="bg-white divide-y divide-gray-200 font-normal">
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Zoe Garlick</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9J 1T9</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635902)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635902)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Greg Boone</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9B 2B1</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635903)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635903)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Julie Goguen</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J0X1R0</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635904)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635904)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Stephanie Browness</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8V 3W6</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635905)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635905)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Mbolatiana Rakotomahanina</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9J0A1</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635906)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635906)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Mahsan Poorasadollahinejad</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8Z1L2</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635907)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635907)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Nasir Minhas</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9J 3Y9</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635908)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635908)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Pascal Odesse</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9J0J2</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635909)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635909)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Frederic Rushishikara</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">h4E2j9</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635910)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635910)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Katherine Charette</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8N 7N8</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635911)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635911)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Majed Nemat</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8T3A1</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635912)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635912)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Hang Le</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">H8s1k7</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635913)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635913)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Hadjaratou Kante</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8r1j6</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635914)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635914)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Sylvie dumas</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">j8t 5c1</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635915)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635915)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Anicee Holtz</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">H9P1L2</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635916)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635916)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Nicholas Lewsey</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9j0b3</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635917)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635917)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Herizo Andriantseheno</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J9J0A1</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635918)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635918)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Kareem Tonge</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">j9a2y5</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635919)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635919)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Khaled Moqbel</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8X3E3</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635920)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635920)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+     <tr>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Ssn_Dob_Occupation_2025</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Stanislava Poncakova</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">1983</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">Canada</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">QC</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">J8P 0B3</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">-</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">3$</td>
+      <td class="px-2 py-1 whitespace-no-wrap text-xs leading-5 text-gray-900 text-center">14.04.2025</td>
+      <td class="px-2 py-1 text-right text-xs leading-5 font-medium text-center">
+       <button
+        wire:click="addToCart(6635921)"
+        class="border-blue-400 border-2 hover:border-blue-600 text-blue-600 font-bold py-2 px-4 rounded-none"
+       >
+        Add to basket
+       </button>
+       <button
+        wire:click="buy(6635921)"
+        class="border-green-400 border-2 hover:border-green-600 text-green-600 font-bold py-2 px-4 rounded-none"
+       >
+        Purchase
+       </button>
+       <a
+        href="https://ssn-dob.net/category-info/55"
+        target="_blank"
+        class="border-gray-400 border-4 hover:border-gray-600 text-gray-600 font-bold py-2 px-4 rounded-none"
+       >
+        Info
+       </a>
+      </td>
+     </tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+ <div class="flex items-center items-center">
+  <div class="flex items-center items-center my-0 mx-auto">
+   <nav role="navigation" aria-label="Pagination Navigation" class="flex items-center m-2 mb-5">
+    <div class="flex justify-between flex-1 sm:hidden">
+     <span>
+      <button
+       wire:click="previousPage"
+       wire:loading.attr="disabled"
+       dusk="previousPage.before"
+       class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 leading-5 rounded-none hover:text-gray-500 focus:outline-none focus:shadow-outline-blue focus:border-blue-300 active:bg-gray-100 active:text-gray-700 transition ease-in-out duration-150"
+      >
+       « Previous
+      </button>
+     </span>
+
+     <span>
+      <button
+       wire:click="nextPage"
+       wire:loading.attr="disabled"
+       dusk="nextPage.before"
+       class="relative inline-flex items-center px-4 py-2 ml-3 text-sm font-medium text-gray-700 bg-white border border-gray-300 leading-5 rounded-none hover:text-gray-500 focus:outline-none focus:shadow-outline-blue focus:border-blue-300 active:bg-gray-100 active:text-gray-700 transition ease-in-out duration-150"
+      >
+       Next »
+      </button>
+     </span>
+    </div>
+
+    <div class="hidden sm:flex-1 sm:flex sm:items-center sm:justify-between justify-between">
+     <div>
+      <span class="relative z-0 inline-flex shadow-sm">
+       <span>
+        <button
+         wire:click="previousPage"
+         dusk="previousPage.after"
+         rel="prev"
+         class="relative inline-flex items-center px-2 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-none leading-5 hover:text-gray-400 focus:z-10 focus:outline-none focus:border-blue-300 focus:shadow-outline-blue active:bg-gray-100 active:text-gray-500 transition ease-in-out duration-150"
+         aria-label="&amp;laquo; Previous"
+        >
+         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+          <path
+           fill-rule="evenodd"
+           d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
+           clip-rule="evenodd"
+          ></path>
+         </svg>
+        </button>
+       </span>
+
+       <span wire:key="paginator-page1"> </span>
+       <span wire:key="paginator-page2">
+        <span aria-current="page">
+         <span
+          class="relative inline-flex items-center px-4 py-2 -ml-px text-sm font-medium text-gray-500 bg-white border border-gray-300 cursor-default leading-5"
+          >2</span
+         >
+        </span>
+       </span>
+       <span wire:key="paginator-page3"> </span>
+       <span wire:key="paginator-page4"> </span>
+       <span wire:key="paginator-page5"> </span>
+       <span wire:key="paginator-page6"> </span>
+       <span wire:key="paginator-page7"> </span>
+       <span wire:key="paginator-page8"> </span>
+       <span wire:key="paginator-page9"> </span>
+       <span wire:key="paginator-page10"> </span>
+
+       <span wire:key="paginator-page166419"> </span>
+       <span wire:key="paginator-page166420"> </span>
+
+       <span>
+        <button
+         wire:click="nextPage"
+         dusk="nextPage.after"
+         rel="next"
+         class="relative inline-flex items-center px-2 py-2 -ml-px text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-none leading-5 hover:text-gray-400 focus:z-10 focus:outline-none focus:border-blue-300 focus:shadow-outline-blue active:bg-gray-100 active:text-gray-500 transition ease-in-out duration-150"
+         aria-label="Next &amp;raquo;"
+        >
+         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+          <path
+           fill-rule="evenodd"
+           d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+           clip-rule="evenodd"
+          ></path>
+         </svg>
+        </button>
+       </span>
+      </span>
+     </div>
+    </div>
+   </nav>
+  </div>
+ </div>
+</div>

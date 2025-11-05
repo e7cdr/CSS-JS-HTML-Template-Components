@@ -1,0 +1,42 @@
+{% load static i18n dict_tags navbar_tags wagtailcore_tags wagtailimages_tags %}
+
+<link rel="stylesheet" href="{% static 'css/carousel.css' %}" />
+<section class="carousel-container">
+ <div class="slider-wrapper">
+  <div class="carousel-title">
+   <h2 class="text-white font-lora text-3xl md:text-4xl">Travel Agency</h2>
+   <h1 class="text-white font-styleScript text-6xl md:text-8xl text-shadow">Milano Travel</h1>
+  </div>
+<div class="slider">
+  {% for item in value.carousel %}
+  <div class="slide-overlay-block">
+   {% image item.image fill-1265x712 as img %}
+   {% if item.link %}
+    <a href="{{ item.link.url }}">
+   {% endif %}
+    <img
+     src="{{ img.url }}"
+     alt="{{ item.caption|default:'Carousel image' }}"
+     id="slide-{{ forloop.counter }}"
+    />
+    {% if item.link %}</a>{% endif %}
+   <div class="slide-overlay"></div>
+  </div>
+  {% empty %}
+   <div class="slide-overlay-block">
+    <img src="{% static 'default_media/azuay.jpg' %}" alt="Default" id="slide-1">
+    <div class="slide-overlay"></div>
+   </div>
+  {% endfor %}
+</div>
+
+<div class="slider-nav nav-fade-in">
+    {% for item in value.carousel %}
+    <a href="#slide-{{ forloop.counter }}"></a>
+    {% empty %}
+    <a href="#slide-1"></a>
+    {% endfor %}
+   </div>
+ </div>
+</section>
+<script src="{% static 'js/carousel.js' %}"></script>

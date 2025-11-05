@@ -1,0 +1,64 @@
+<link
+ rel="stylesheet"
+ href="css/footer.css" />
+<footer>
+ <div class="footer-container">
+  <div>
+   <a href="/">
+    <img
+     src="logo.png"
+     alt="Milano Travel Logo"/>
+   </a>
+   <div class="social-media-wrap">
+    <button
+     type="button">
+     <i class="fab fa-x-twitter"></i>
+    </button>
+    <!-- Wagtail settings calling the app site_settings to retrieve the social media links -->
+    {% if settings.site_settings.FooterLinks.facebook %}
+    <button
+     class="bg-white text-lightBlue-600 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
+     type="button">
+     <a
+      href="{{settings.site_settings.FooterLinks.facebook}}"
+      class="fab fa-facebook-square"></a>
+    </button>
+    {% endif %} {% if settings.site_settings.FooterLinks.instagram %}
+    <button
+     class="bg-white text-pink-400 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
+     type="button">
+     <a class="fab fa-instagram"></a>
+    </button>
+    {% endif %} {% if settings.site_settings.FooterLinks.tiktok %}
+    <button
+     class="bg-white text-blueGray-800 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
+     type="button">
+     <a class="fab fa-tiktok"></a>
+    </button>
+    {% endif %} {% if settings.site_settings.FooterLinks.youtube %}
+    <button
+     class="bg-white text-blueGray-800 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
+     type="button">
+     <a
+      class="fab fa-youtube"
+      style="color: red"></a>
+    </button>
+    {% endif %} {% if settings.site_settings.FooterLinks.whatsapp %}
+    <button
+     class="bg-white text-blueGray-800 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
+     type="button">
+     <a
+      class="fab fa-whatsapp"
+      style="color: green"></a>
+    </button>
+    {% endif %}
+   </div>
+  </div>
+  <hr/>
+  <div class="footer-copyright">
+   <p>
+    © Copyright 2021. All Rights Reserved.
+   </p>
+  </div>
+ </div>
+</footer>

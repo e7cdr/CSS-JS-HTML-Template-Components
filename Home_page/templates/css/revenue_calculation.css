@@ -1,0 +1,76 @@
+body {
+    background: rgb(45, 45, 63);
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-variant: small-caps;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+.container h1 {
+    text-align: center;
+    box-shadow: 0 0 3px black;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+#userInputs {
+    display: flex;
+    box-shadow: 0 0 3px black;
+    padding: 1rem;
+    border-radius: 1rem;
+
+}
+
+form label, form input {
+    font-weight: 700;
+}
+
+form label {
+    flex-basis: 100%;
+    flex-grow: 1;
+
+}
+
+form input {
+    flex-shrink: 2;
+    display: block;
+    flex-basis: 20%;
+    width: 4rem;
+}
+
+.input {
+    display: flex;
+    flex-basis: 50%;
+    margin: 1rem;
+}
+
+#results {
+    font-size: large;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color:rgb(45, 45, 63);
+    height: 20rem;
+    width: 100%;
+    margin-left: 2rem;
+    padding-inline: 1rem;
+    box-shadow: 0 0 3px black;
+    border-radius: 1rem;
+
+}
+
+button {
+    font-size: large;
+    background-color: rgb(51, 51, 98);
+    color: white;
+    border: 1px solid black;
+    padding: 0.4rem;
+    border-radius: 1rem;
+}
