@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="css/gridded_category.css">
+</head>
+<body>
+    <section class="gridded-category-container">
+        <div class="wrapper">
+            <div class="category">
+                <h1 class="category-title">Category 1</h1>
+                <div class="gridded-images">
+                <!-- <a href=""><img src="EKC.png" alt="" class="images"></a>
+                <a href=""><img src="EKC.png" alt="" class="images"></a>
+                <a href=""><img src="EKC.png" alt="" class="images"></a> -->
+                <img src="EKC.png" alt="" class="images">
+                <img src="EKC.png" alt="" class="images">
+                <img src="EKC.png" alt="" class="images">
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        let tl = gsap.timeline();
+
+        tl.from('.category', {
+            opacity: 0,
+            scale: 0,
+            duration: 1,
+            ease: "power1.inOut",
+        }).fromTo('.images', {
+            opacity: 0,
+            scale: 3,
+            y: 300,
+         }, {
+            opacity: 1,
+            scale: 1,
+            duration: 1,
+            y: 0,
+            ease: "sine.out",
+            stagger: {
+                grid: 'auto',
+                from: "random",
+                each: 0.5,
+            }
+        }).to('.images', {
+            scale: 0.96,
+            duration: 1,
+            repeat: -1,
+            ease: "slow(0.2, 0.7, false)",
+            yoyo: true,
+            stagger: {
+                from: "edges",
+                grid: "auto",
+                ease: "power3.inOut",
+                amount: 2,
+            }
+        });
+    });
+
+</script>
+</html>

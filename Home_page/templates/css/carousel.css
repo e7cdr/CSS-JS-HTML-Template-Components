@@ -59,6 +59,7 @@
     width: 100%; /* Full width within flex item */
     height: 100%; /* Fill slider height (inherits from wrapper) */
     display: block; /* Remove inline spacing */
+
 }
 
 .slide-overlay-block{

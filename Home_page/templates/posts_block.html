@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <link rel="stylesheet" href="css/posts_block.css">
+</head>
+
+<section class="post-container">
+    <h1>Latest Posts</h1>
+<div class="post-wrapper">
+    <a href="/">
+    <div class="post-card">
+        <div class="post-image-overlay" aria-label="hidden"></div>
+        <img class="post-cover" src="azuay.jpg" alt="">
+        <div class="post-desc">
+        <p class="post-date">Nov 28, 2025</p>
+        <div class="author-info">    
+            <img src="mountain.jpg" height="25" width="25"  alt="" class="author-pic">
+            <p class="author-name">Euris Villa Carpio</p>
+        </div>
+        <p class="post-title">This is the post title, it needs to be bottom side</p>
+        </div>
+    </div>
+    </a>
+    <a href="/">
+    <div class="post-card">
+        <div class="post-image-overlay" aria-label="hidden"></div>
+        <img class="post-cover" src="azuay.jpg" alt="">
+        <div class="post-desc">
+        <p class="post-date">Nov 28, 2025</p>
+        <div class="author-info">    
+            <img src="mountain.jpg" height="25" width="25"  alt="" class="author-pic">
+            <p class="author-name">Euris Villa Carpio</p>
+        </div>
+        <p class="post-title">This is the post title, it needs to be bottom side</p>
+        </div>
+    </div>
+    </a>
+    <a href="/">
+    <div class="post-card">
+        <div class="post-image-overlay" aria-label="hidden"></div>
+        <img class="post-cover" src="azuay.jpg" alt="">
+        <div class="post-desc">
+        <p class="post-date">Nov 28, 2025</p>
+        <div class="author-info">    
+            <img src="mountain.jpg" height="25" width="25"  alt="" class="author-pic">
+            <p class="author-name">Euris Villa Carpio</p>
+        </div>
+        <p class="post-title">This is the post title, it needs to be bottom side</p>
+        </div>
+    </div>
+    </a>
+    <a href="/">
+    <div class="post-card">
+        <div class="post-image-overlay" aria-label="hidden"></div>
+        <img class="post-cover" src="azuay.jpg" alt="">
+        <div class="post-desc">
+        <p class="post-date">Nov 28, 2025</p>
+        <div class="author-info">    
+            <img src="mountain.jpg" height="25" width="25"  alt="" class="author-pic">
+            <p class="author-name">Euris Villa Carpio</p>
+        </div>
+        <p class="post-title">This is the post title, it needs to be bottom side</p>
+        </div>
+    </div>
+    </a>
+    </div>
+</div>
+</section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        let tl = gsap.timeline();
+
+        tl.from('.post-wrapper', {
+            opacity: 0,
+            scale: 0,
+            duration: 1,
+            ease: "power1.inOut",
+        }).fromTo('.post-card', {
+            opacity: 0,
+            scale: 3,
+            y: 300,
+         }, {
+            opacity: 1,
+            scale: 1,
+            duration: 0.3,
+            y: 0,
+            ease: "sine.out",
+            stagger: {
+                grid: 'auto',
+                from: "random",
+                each: 0.5,
+            }
+        }).from('.')
+        // .to('.images', {
+        //     scale: 0.96,
+        //     duration: 1,
+        //     repeat: -1,
+        //     ease: "slow(0.2, 0.7, false)",
+        //     yoyo: true,
+        //     stagger: {
+        //         from: "edges",
+        //         grid: "auto",
+        //         ease: "power3.inOut",
+        //         amount: 2,
+        //     }
+        // });
+    });
+</script>
+</html>

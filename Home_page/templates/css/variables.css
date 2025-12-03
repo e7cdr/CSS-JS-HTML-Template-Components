@@ -106,8 +106,8 @@
   --cyan-dark-100: #000000;
 
   /* Card Variables */
-  --card-height: 25rem;
-  --card-width: 18rem;
+  --card-height: 50rem;
+  --card-width: 33rem;
   --card-padding: calc(var(--card-height) - var(--card-width));
   --card-background: rgb(217, 217, 217);
   --warning-color: rgba(255, 0, 0, 0.60);

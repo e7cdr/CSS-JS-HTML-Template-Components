@@ -1,0 +1,17 @@
+
+
+.band-container {
+    background: rgb(66, 51, 101);
+    width: 100%;
+}
+
+.badges-wrapper {
+    display: flex
+
+    
+}
+
+.badges {
+    width: 100%;
+    filter: contrast(0) brightness(100);
+}
